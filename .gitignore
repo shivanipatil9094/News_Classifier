@@ -1,0 +1,15 @@
+# Node (Angular)
+node_modules/
+dist/
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea

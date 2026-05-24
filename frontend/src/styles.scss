@@ -1,0 +1,29 @@
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+$news-primary: mat.define-palette(mat.$blue-palette, 800);
+$news-accent:  mat.define-palette(mat.$orange-palette, 700);
+
+$theme: mat.define-light-theme((
+  color: (
+    primary: $news-primary,
+    accent:  $news-accent,
+  ),
+  typography: mat.define-typography-config(),
+  density: 0,
+));
+
+@include mat.all-component-themes($theme);
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #f5f7fa;
+}
+
+mat-card {
+  border-radius: 12px !important;
+}
